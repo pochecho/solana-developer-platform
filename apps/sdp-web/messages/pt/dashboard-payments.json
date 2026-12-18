@@ -1750,7 +1750,9 @@
       "openSale": {
         "title": "Depósito",
         "depositAmount": "Valor a enviar"
-      }
+      },
+      "titleIn": "{amount} em {party}",
+      "sharesRedeemed": "{shares} resgatadas"
     },
     "requestDetail": {
       "paymentLink": "Link de pagamento",
