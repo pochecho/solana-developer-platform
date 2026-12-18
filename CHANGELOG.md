@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.92.1](https://github.com/solana-foundation/solana-developer-platform/compare/v0.92.0...v0.92.1) (2026-12-18)
+
+### Bug Fixes
+
+* **web:** fix the five Activity review findings, with a queued payout's movement on its operation ([#3321](https://github.com/solana-foundation/solana-developer-platform/pull/3321)) ([36219d4](https://github.com/solana-foundation/solana-developer-platform/commit/36219d48c179257436ad6d457afc66fb93ab1323))
+
 ## [0.92.0](https://github.com/solana-foundation/solana-developer-platform/compare/v0.91.1...v0.92.0) (2026-12-18)
 
 ### Features
